@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "CICD-demo",
-    "slug": "CICD-DEMO",
-    "version": "1.0.0",
+    "name": "CICD-demo2",
+    "slug": "CICD-DEMO2",
+    "version": "1.0.0", 
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -22,15 +22,20 @@
       "policy": "appVersion"
     },
     "extra": {
-      
+      "eas": {
+        "projectId": "5a69b4ca-f47a-47c1-b224-f7cac071f99c"
+      }
     },
-    
     "android": {
       "package": "com.yourdomain.yourapp",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       }
+    },
+    "owner": "cjdevs",
+    "updates": {
+      "url": "https://u.expo.dev/5a69b4ca-f47a-47c1-b224-f7cac071f99c"
     }
-  } 
+  }
 }
