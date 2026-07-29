@@ -50,7 +50,7 @@ export default function App() {
       </SafeAreaView>
     </SafeAreaProvider>
   );
-}bcjks
+}
 
 const styles = StyleSheet.create({
   safeArea: {
