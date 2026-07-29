@@ -55,7 +55,7 @@ export default function App() {
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
-    backgroundColor: '#108541',
+    backgroundColor: '#de0d22',
   },
   container: {
     flex: 1,
