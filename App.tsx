@@ -50,12 +50,12 @@ export default function App() {
       </SafeAreaView>
     </SafeAreaProvider>
   );
-}bcjks
+}
 
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
-    backgroundColor: '#108541',
+    backgroundColor: 'pink',
   },
   container: {
     flex: 1,
